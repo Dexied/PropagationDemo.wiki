@@ -1,3 +1,12 @@
+![line](https://github.com/Dexied/PropagationDemo/assets/33525453/27686879-a034-4798-8383-14f0bc1b3477)
+
+The demo project has ready-made Actor examples that can generate Niagara, HISM and Sprite. 
+
+![image](https://github.com/Dexied/PropagationDemo/assets/33525453/e8bd48b1-ed22-4ead-9485-a05b5510c76a)
+
+![line](https://github.com/Dexied/PropagationDemo/assets/33525453/27686879-a034-4798-8383-14f0bc1b3477)
+
+
 Let's create an Actor, and generate the points, and then pass them to Niagara:
 
 ![image](https://github.com/Dexied/PropagationDemo/assets/33525453/ee1a7e72-8611-4112-943a-63996161cc11)
